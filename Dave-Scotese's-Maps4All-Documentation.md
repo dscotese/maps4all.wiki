@@ -26,7 +26,7 @@ A Locale is another map and a set of pins in that map.  These pins are maintaine
 
 1. Log in as administrator.
 1. Choose the name of the locale.  This needs to be something that can go in a URL between two /'s.  Say you picked temecula-valley...
-1. Visit http://www.resourcemap.org/national/admin/create/[locale name] or, in our example, http://www.resourcemap.org/national/admin/create/temecula-valley
+1. Visit http://www.resourcemap.org/national/admin/create/[locale_name] or, in our example, http://www.resourcemap.org/national/admin/create/temecula-valley
 1. You will be redirected to the new site (http://www.resourcemap.org/temecula-valley/
 
 #### Remove an existing locale
